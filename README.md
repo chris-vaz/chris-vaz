@@ -1,80 +1,47 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=46&duration=2200&pause=100000&color=E0434F&center=true&vCenter=true&repeat=false&width=700&height=80&lines=Christy+Vas" alt="Christy Vas" />
+  <img src="assets/header.svg" width="100%" alt="Christy Vas, Full-Stack Software Engineer: FastAPI, C# .NET and React, now building with AI agents and workflows" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=9B242D&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;FastAPI+%26+C%23+.NET+%E2%9C%94;Now+building+with+AI+%26+workflows;Turning+ideas+into+code;Always+learning%2C+always+shipping" alt="Full-Stack Software Engineer" />
+  <a href="https://www.linkedin.com/in/chris-vaz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-E0434F?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D12" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:christyvas23@gmail.com?subject=Hello%20Christy,%20from%20GitHub"><img src="https://img.shields.io/badge/Email-Say_hello-E0434F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D12" alt="Send an email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=chris-vaz&style=for-the-badge&color=9B242D&labelColor=0D0D12&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
+
+<br />
+
+## 👨‍💻 About me
+
+I'm a **full-stack developer** who loves building things that are useful, fast and bring people together. I enjoy solving tough problems, and right now I'm pointing that energy at **AI and automation**. Fun fact: my code runs on coffee ☕
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chris-vaz/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:christyvas23@gmail.com?subject=Hello%20Christy,%20from%20GitHub"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=chris-vaz&style=for-the-badge&color=9B242D&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="assets/now.svg" width="100%" alt="Recently completed: FastAPI and C# / .NET. Currently learning: AI engineering with LLMs, AI agents, RAG and automation workflows. Interested in: backend systems, APIs and tools that save people time." />
 </p>
 
----
-
-## 👨‍💻 About Me
-
-I'm a **full-stack developer** who loves building things that are useful, fast, and connect people. I enjoy solving tough problems, and right now I'm pointing that energy at **AI and automation**.
-
-- ✅ **Recently completed:** **FastAPI** and **C# / .NET** development
-- 🤖 **Currently learning:** AI engineering: LLMs, AI agents, RAG, and automation workflows
-- 💡 **Interested in:** backend systems, APIs, and tools that save people time
-- ☕ **Fun fact:** my code runs on coffee
-
-```python
-class ChristyVas:
-    role       = "Full-Stack Developer"
-    completed  = ["FastAPI", "C# / .NET"]
-    learning   = ["LLMs", "AI Agents", "RAG", "Workflow Automation"]
-    mindset    = "Always learning, one line of code at a time"
-
-    def say_hi(self):
-        return "Thanks for stopping by! Let's build something together 🚀"
-```
-
----
-
-## 🤖 AI & Automation
-
-<p>
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Google%20AI-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-9B242D?style=flat-square&logo=googlebard&logoColor=white" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/Workflow%20Automation-1a1b27?style=flat-square&logo=zapier&logoColor=white" alt="Workflow Automation" />
-  <img src="https://img.shields.io/badge/Intelligent%20Assistants-9B242D?style=flat-square&logo=probot&logoColor=white" alt="Intelligent Assistants" />
-  <img src="https://img.shields.io/badge/Python%20Automation-1a1b27?style=flat-square&logo=python&logoColor=white" alt="Python Automation" />
-  <img src="https://img.shields.io/badge/AI%20App%20Integrations-9B242D?style=flat-square&logo=githubactions&logoColor=white" alt="AI App Integrations" />
-</p>
-
-> Building AI into real applications: LLM-powered APIs on **FastAPI**, intelligent services on **.NET**, and automated workflows that handle the boring work.
-
----
-
-## 🧰 Tech Stack
-
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,php,java,cs,dart&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, PHP, Java, C#, Dart" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,vuetify,tailwind,bootstrap&theme=dark" alt="React, Next.js, Vue, Nuxt.js, Vuetify, Tailwind CSS, Bootstrap" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,flask,dotnet,nodejs,express,laravel,spring&theme=dark" alt="FastAPI, Flask, ASP.NET, Node.js, Express, Laravel, Spring Boot" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,react&theme=dark" alt="Flutter, React Native" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,mongodb&theme=dark" alt="PostgreSQL, MySQL, Supabase, MongoDB" /> |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github&theme=dark" alt="AWS, Docker, Vercel, Git, GitHub" /> |
-| **Tools & Design** | <img src="https://skillicons.dev/icons?i=postman,visualstudio,vscode,figma,pr&theme=dark" alt="Postman, Visual Studio, VS Code, Figma, Premiere Pro" /> |
-
-<sub>Also: SQL · Jinja2 · Socket.IO · MySQL Workbench · Canva · AWS EC2</sub>
----
-
-## 📫 Let's Connect
+<br />
 
 <p align="center">
-  I'm always open to collaborating, learning from others, or just talking tech.<br/>
-  Feel free to reach out on <a href="https://www.linkedin.com/in/chris-vaz/">LinkedIn</a> or <a href="mailto:christyvas23@gmail.com">email</a>!
+  <img src="assets/ai.svg" width="100%" alt="AI and automation: OpenAI API, Google AI, LLM agents and RAG, prompt engineering, workflow automation and Python automation" />
 </p>
 
+> LLM-powered APIs on **FastAPI**, intelligent services on **.NET**, and automated workflows that handle the boring work.
+
+<br />
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=E0434F&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%F0%9F%9A%80;Let's+build+something+great+together" alt="Thanks for visiting" />
+  <img src="assets/stack.svg" width="100%" alt="Tech stack. Languages: HTML, CSS, JavaScript, TypeScript, Python, PHP, Java, C#, Dart. Frontend: React, Next.js, Vue, Nuxt, Vuetify, Tailwind, Bootstrap. Backend: FastAPI, Flask, .NET, Node.js, Express, Laravel, Spring. Mobile: Flutter, React Native. Databases: PostgreSQL, MySQL, Supabase, MongoDB, Firebase. Cloud and DevOps: AWS, Docker, Vercel, Git, GitHub. Tools and design: Postman, Visual Studio, VS Code, Figma, Premiere Pro." />
+</p>
+
+<p align="center"><sub>Also: SQL · Jinja2 · Socket.IO · MySQL Workbench · Canva · AWS EC2</sub></p>
+
+<br />
+
+## 📫 Let's connect
+
+I'm always open to collaborating, learning from others, or just talking tech. Reach out on **[LinkedIn](https://www.linkedin.com/in/chris-vaz/)** or by **[email](mailto:christyvas23@gmail.com)**.
+
+<br />
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting. Let's build something great together." />
 </p>
